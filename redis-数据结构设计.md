@@ -21,3 +21,8 @@
 nick-id: nickname -> userid
 
 nick-available: nickname -> available
+
+## ref
+
+[Redis 中文文档](http://www.redis.cn/commands.html)
+
